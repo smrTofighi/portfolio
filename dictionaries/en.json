@@ -1,0 +1,143 @@
+{
+  "hero": {
+    "jobTitle": "Full Stack Developer",
+    "title1": "Designing & Building",
+    "title2": "digital experiences",
+    "title3": "that truly connect",
+    "intro": "I craft modern, high-performance web applications with clean code, engaging design, and user experiences that make an impact.",
+    "btnWork": "View Work",
+    "btnContact": "Get in Touch"
+  },
+  "navbar": [
+    "Home",
+    "Projects",
+   "Skills",
+   "About",
+    "Contact"
+  ],
+  "skills": {
+    "badge": "Technical Expertise",
+    "title1": "Skills & ",
+    "title2": "Technologies",
+    "desc": "A comprehensive toolkit for building modern, scalable web and mobile applications from concept to deployment.",
+    "categoryTitles": [
+      "Frontend & Mobile",
+      "Programming Languages",
+      "Flutter State Management",
+      "Backend",
+      "Database",
+      "Backend-as-a-Service (BaaS)",
+      "DevOps"
+    ],
+    "categoryDescs": [
+      "Building responsive web & mobile applications",
+      "Languages I use for development",
+      "Mastering various state management approaches in Flutter",
+      "Creating scalable backend services",
+      "Managing structured and unstructured data",
+      "Integrating cloud-based backend platforms",
+      "Deploying and scaling applications"
+    ],
+    "alsoWorking": "Also Working With",
+    "statLabels": [
+      "Projects Completed",
+      "Years Experience",
+      "Happy Clients",
+      "Cups of Coffee"
+    ]
+  },
+  "projects": {
+    "badge": "Portfolio",
+    "title1": "Featured ",
+    "title2": "Projects",
+    "desc": "A selection of my commercial and practice projects, showcasing my expertise in web and mobile development.",
+    "filters": {
+      "all": "All Projects",
+      "production": "Production",
+      "practice": "Practice",
+      "mobile": "Mobile",
+      "web": "Web & FullStack"
+    },
+    "buttons": {
+      "github": "Source Code",
+      "live": "Live Demo",
+      "download": "Download App",
+      "viewDetails": "View Details",
+      "close": "Close"
+    },
+    "labels": {
+      "status": "Status",
+      "type": "Type",
+      "techStack": "Tech Stack"
+    }
+  },
+ "projectsData": {
+    "rent_app_flutter": {
+      "title": "Car Rental App",
+      "shortDesc": "A modern car rental mobile app built with Flutter, Firebase, and GetX.",
+      "fullDesc": "A feature-rich car rental application showcasing modern Flutter UI and smooth animations. It leverages GetX for robust state management and routing. The app integrates Firebase for the backend and database, and features live location tracking for vehicles, providing a seamless user experience."
+    },
+    "spotify_app_flutter": {
+      "title": "Spotify Clone App",
+      "shortDesc": "A music player mobile app built with Flutter, Firebase, and BloC pattern.",
+      "fullDesc": "A feature-rich online music player application showcasing a modern dark UI in Flutter. The project implements the BloC pattern for predictable and highly scalable state management. It seamlessly integrates with Firebase for secure user authentication and real-time cloud data storage, emphasizing clean architecture and smooth media playback.",
+      "alertMessage": "Note: Please enable your VPN to bypass regional restrictions and connect to Firebase successfully."
+    }
+  },
+  "about": {
+    "badge": "Get to Know Me",
+    "title1": "About ",
+    "title2": "Me",
+    "missionTitle": "My Vision & Path",
+    "missionP1": "I am a passionate developer focused on building functional and accessible digital experiences. I highly value continuous learning and always strive to use technology to create solutions for real-world problems.",
+    "missionP2": "While I am highly proficient in developing with React, Flutter, and Express, my current main focus and passion lie in diving deeper into modern architectures like Next.js and NestJS. In my free time, you can usually find me playing Dota 2 or editing videos.",
+    "passionsTitle": "What I Love Building",
+    "signaturePre": "Crafted with passion by",
+    "signatureName": "Seyyed Mohammad Reza Tofighi",
+    "journeyTitle": "My Developer Journey",
+    "ctaText": "Ready to bring ideas to life?",
+    "ctaButton": "Let's Work Together",
+    "passions": [
+      { "title": "Cross-Platform Apps", "desc": "Building smooth, near-native mobile experiences using Flutter." },
+      { "title": "Modern Web Platforms", "desc": "Developing fast, SEO-friendly, and scalable web apps with the React ecosystem." },
+      { "title": "Backend Development", "desc": "Designing optimized APIs using Node.js with a strong focus on clean architecture." }
+    ],
+    "journey": [
+      { "year": "2022", "title": "The Beginning", "company": "Self-Taught", "desc": "I started my journey by understanding algorithmic thinking and OOP principles, dedicating significant time to mastering the fundamentals of JavaScript and Dart." },
+      { "year": "2023 - 2024", "title": "Building Real Applications", "company": "Freelance & Practice", "desc": "Stepping into real-world projects, I became proficient in frontend development with React, mobile apps with Flutter, and backend with Express, building various full-stack applications." },
+      { "year": "2024 - Present", "title": "Modern Architecture & Scaling", "company": "Continuous Growth", "desc": "Currently, I am focused on deepening my knowledge in Next.js and NestJS to build cleaner, highly scalable systems aligned with modern industry standards." }
+    ]
+  },"contact": {
+    "badge": "Let's Connect",
+    "title1": "Get In ",
+    "title2": "Touch",
+    "desc": "Have a project in mind or just want to say hi? Feel free to reach out.",
+    "form": {
+      "title": "Send me a message",
+      "name": "Your Name",
+      "email": "Email Address",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "infoTitle": "Contact Information",
+    "socialsTitle": "Follow Me",
+    "availability": {
+      "status": "Not Currently Available",
+      "desc": "I'm not taking on new freelance projects at the moment, but I'm always open to interesting conversations."
+    },
+    "cta": {
+      "title": "Prefer direct email?",
+      "desc": "You can bypass the form and shoot me an email directly. I usually respond within 24 hours.",
+      "button": "Send Direct Email"
+    },
+    "info": {
+      "locationLabel": "Location",
+      "location": "Iran, Qom",
+      "emailLabel": "Email",
+      "email": "mrtofxn@gmail.com",
+      "phoneLabel": "Phone Number",
+      "phone": "0920 085-4532"
+    }
+  }
+}
